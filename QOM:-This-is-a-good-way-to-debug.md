@@ -1,5 +1,5 @@
 # Background
-I favor to regulate some sensor values in `qemu` (an emc1413 device) to set off an event, and the usage of `qom` does this perfectly.
+I favor to regulate some sensor values in `qemu` (e.g, an emc1413 device) to set off an event, and the usage of `qom` does this perfectly.
 Maybe you can say, you can use set threshold, or in sensor process to create a fake value to do that,I suppose this may additionally have some unknown effects, and I assume it would be extra simple to simulate immediately from the hardware. This is lucky that `qom` has functionality to do that.
 
 # BTW
